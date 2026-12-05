@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Durka Devi | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+.hero {
+    background: #171717;
+    color: white;
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 50px 8%;
+    flex-wrap: wrap;
+}
+
+.hero img {
+    width: 230px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 4px solid white;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-text span {
+    color: #d6b36a;
+}
+
+.hero-text p {
+    line-height: 1.8;
+    color: #ddd;
+}
+
+.btn {
+    display: inline-block;
+    background: #d6b36a;
+    color: black;
+    padding: 12px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+section {
+    padding: 65px 10%;
+}
+
+h2.title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.about {
+    text-align: center;
+    line-height: 2;
+    max-width: 800px;
+    margin: auto;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.skill {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #ddd;
+    font-weight: bold;
+}
+
+.education-card {
+    background: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border-left: 5px solid #d6b36a;
+    line-height: 2;
+    border-radius: 8px;
+}
+
+.objective {
+    background: #171717;
+    color: white;
+    text-align: center;
+    line-height: 2;
+    border-radius: 12px;
+    padding: 35px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.contact {
+    text-align: center;
+    line-height: 2.5;
+}
+
+.contact a {
+    color: #9b762c;
+    text-decoration: none;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media(max-width:600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .hero {
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>DURKA DEVI</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+
+    <img src="profile.jpg" alt="Durka Devi">
+
+    <div class="hero-text">
+        <p>Hello, Welcome to My Portfolio</p>
+
+        <h1>I'm <span>Durka Devi</span></h1>
+
+        <h3>Aspiring Digital Marketer & Creative Designer</h3>
+
+        <p>
+        I am a passionate learner interested in
+        digital marketing, creative designing and
+        content creation.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+
+</div>
+
+<section id="about">
+
+    <h2 class="title">About Me</h2>
+
+    <div class="about">
+        <p>
+        Hello! I'm Durka Devi. I have completed
+        my 12th standard and I am interested in
+        building my career in digital marketing
+        and creative designing.
+        </p>
+
+        <p>
+        I enjoy learning new skills, creating
+        digital content and exploring creative ideas.
+        I am a responsible, hardworking and
+        enthusiastic learner.
+        </p>
+    </div>
+
+</section>
+
+<section id="skills">
+
+    <h2 class="title">My Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill">Canva Designing</div>
+
+        <div class="skill">Digital Marketing</div>
+
+        <div class="skill">Content Creation</div>
+
+        <div class="skill">MS Word</div>
+
+        <div class="skill">Communication Skills</div>
+
+        <div class="skill">Time Management</div>
+
+        <div class="skill">Teamwork</div>
+
+    </div>
+
+</section>
+
+<section id="education">
+
+    <h2 class="title">Education</h2>
+
+    <div class="education-card">
+
+        <h3>Higher Secondary Education</h3>
+
+        <p>Qualification: 12th Completed</p>
+
+        <p>Interested Field: Digital Marketing</p>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2 class="title">Career Objective</h2>
+
+    <div class="objective">
+
+        <p>
+        To build a successful career in digital
+        marketing and creative designing by
+        utilizing my creativity, communication,
+        and technical skills while continuously
+        learning and contributing to
+        organizational growth.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <h2 class="title">Contact Me</h2>
+
+    <div class="contact">
+
+        <p>Email:
+        <a href="mailto:durkadevi8489@gmail.com">
+        durkadevi8489@gmail.com
+        </a>
+        </p>
+
+        <p>Thank you for visiting my portfolio!</p>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>© 2026 Durka Devi | Personal Portfolio</p>
+
+</footer>
+
+</body>
+</html>
